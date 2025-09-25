@@ -7,3 +7,5 @@ The core implementation involves using the `speech_recognition` library to captu
 Key features of the system include real-time sentiment analysis from microphone input, batch sentiment analysis of audio files, and a menu-driven interface for ease of use. The project demonstrates the integration of multiple Python libraries for effective sentiment analysis, highlighting its potential applications in areas such as customer feedback analysis, sentiment monitoring in audio content, and sentiment-driven decision-making.
 
 Overall, this project contributes to the field of natural language processing by extending sentiment analysis capabilities to audio input, offering a valuable tool for analyzing and understanding the emotional context of spoken language in various domains.
+
+Co-authored by Mayon Rajpoot and Akshat Thakur
